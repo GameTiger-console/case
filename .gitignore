@@ -1,0 +1,6 @@
+# OS and editors
+.DS_Store
+*~
+
+# Blender backups
+*.blend[0-9]
